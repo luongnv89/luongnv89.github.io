@@ -58,7 +58,7 @@
       "language": "Python",
       "homepage": "https://music-cli.luongnv.com",
       "createdAt": "2025-12-29",
-      "stars": 92,
+      "stars": 93,
       "forks": 28
     },
     {
@@ -95,7 +95,7 @@
       "name": "idd",
       "url": "https://github.com/luongnv89/idd",
       "description": "Turn GitHub Issues Into Structured, Agent-Ready Work Orders",
-      "language": "Shell",
+      "language": "Python",
       "homepage": "http://luongnv.com/idd/",
       "createdAt": "2026-03-20",
       "stars": 15,
@@ -118,7 +118,7 @@
       "language": "TypeScript",
       "homepage": "http://luongnv.com/awesome-cheatsheets/",
       "createdAt": "2026-05-18",
-      "stars": 11,
+      "stars": 12,
       "forks": 5
     },
     {
