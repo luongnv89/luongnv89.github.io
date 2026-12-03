@@ -4,8 +4,8 @@
       "name": "claude-howto",
       "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value",
       "language": "Python",
-      "stars": 47771,
-      "forks": 5781,
+      "stars": 47794,
+      "forks": 5782,
       "url": "https://github.com/luongnv89/claude-howto",
       "landingPage": "https://luongnv.com/claude-howto",
       "logo": "/images/projects/claude-howto.svg"
@@ -33,7 +33,7 @@
       "name": "pi-extensions",
       "description": "Collection of extensions and themes for Pi, the open-source coding agent",
       "language": "TypeScript",
-      "stars": 166,
+      "stars": 167,
       "forks": 35,
       "url": "https://github.com/luongnv89/pi-extensions",
       "logo": "/images/projects/pi-extensions.svg"
@@ -61,7 +61,7 @@
       "name": "music-cli",
       "description": "A command-line music player for coders — background daemon with radio streaming, local MP3s, and AI-generated music",
       "language": "Python",
-      "stars": 93,
+      "stars": 95,
       "url": "https://github.com/luongnv89/music-cli",
       "landingPage": "https://music-cli.luongnv.com",
       "logo": "/images/projects/music-cli.svg",
