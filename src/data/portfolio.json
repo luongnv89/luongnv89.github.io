@@ -4,8 +4,8 @@
       "name": "claude-howto",
       "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value",
       "language": "Python",
-      "stars": 47807,
-      "forks": 5785,
+      "stars": 47823,
+      "forks": 5786,
       "url": "https://github.com/luongnv89/claude-howto",
       "landingPage": "https://luongnv.com/claude-howto",
       "logo": "/images/projects/claude-howto.svg"
@@ -42,7 +42,7 @@
       "name": "rex-extensions",
       "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations",
       "language": "JavaScript",
-      "stars": 29,
+      "stars": 30,
       "forks": 1,
       "url": "https://github.com/luongnv89/rex-extensions",
       "logo": "/images/projects/rex-extensions.svg"
@@ -111,7 +111,7 @@
       "description": "Hand-verified free AI credits and token offers, aggregated in one catalog",
       "language": "TypeScript",
       "stars": 14,
-      "forks": 2,
+      "forks": 3,
       "url": "https://github.com/luongnv89/freetokens",
       "landingPage": "https://freetokens.custats.info/",
       "logo": "/images/projects/freetokens.svg"
@@ -131,7 +131,7 @@
       "name": "awesome-cheatsheets",
       "description": "Cheatsheets for AI tools and concepts: coding agents, models, prompting and more",
       "language": "TypeScript",
-      "stars": 12,
+      "stars": 13,
       "forks": 5,
       "url": "https://github.com/luongnv89/awesome-cheatsheets",
       "landingPage": "https://luongnv.com/awesome-cheatsheets/",

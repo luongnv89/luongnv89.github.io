@@ -78,7 +78,7 @@
       "language": "JavaScript",
       "homepage": "http://luongnv.com/rex-extensions/",
       "createdAt": "2026-11-05",
-      "stars": 29,
+      "stars": 30,
       "forks": 1
     },
     {
@@ -109,7 +109,7 @@
       "homepage": "https://freetokens.custats.info/",
       "createdAt": "2026-08-21",
       "stars": 14,
-      "forks": 2
+      "forks": 3
     },
     {
       "name": "awesome-cheatsheets",
@@ -118,7 +118,7 @@
       "language": "TypeScript",
       "homepage": "http://luongnv.com/awesome-cheatsheets/",
       "createdAt": "2026-05-18",
-      "stars": 12,
+      "stars": 13,
       "forks": 5
     },
     {
@@ -278,6 +278,16 @@
       "language": "JavaScript",
       "homepage": "",
       "createdAt": "2026-11-03",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "factory-kit",
+      "url": "https://github.com/luongnv89/factory-kit",
+      "description": "Hermes-native, Telegram-first engineering workflow kit for GitHub projects using IDD and reusable skills.",
+      "language": "Python",
+      "homepage": "",
+      "createdAt": "2026-10-04",
       "stars": 1,
       "forks": 0
     },
@@ -568,16 +578,6 @@
       "language": "HTML",
       "homepage": "https://luongnv.com/factory-kit-website/",
       "createdAt": "2026-10-06",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "factory-kit",
-      "url": "https://github.com/luongnv89/factory-kit",
-      "description": "Hermes-native, Telegram-first engineering workflow kit for GitHub projects using IDD and reusable skills.",
-      "language": "Python",
-      "homepage": "",
-      "createdAt": "2026-10-04",
       "stars": 0,
       "forks": 0
     },
