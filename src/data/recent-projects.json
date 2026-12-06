@@ -8,7 +8,7 @@
       "language": "TypeScript",
       "homepage": "https://luongnv.com/asm",
       "createdAt": "2026-03-11",
-      "stars": 976,
+      "stars": 977,
       "forks": 83
     },
     {
@@ -58,7 +58,7 @@
       "language": "Python",
       "homepage": "https://music-cli.luongnv.com",
       "createdAt": "2025-12-29",
-      "stars": 96,
+      "stars": 97,
       "forks": 28
     },
     {
@@ -259,7 +259,7 @@
       "homepage": "",
       "createdAt": "2026-03-29",
       "stars": 1,
-      "forks": 5
+      "forks": 6
     },
     {
       "name": "milo-website",
@@ -390,6 +390,16 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "ahead-of-time",
+      "url": "https://github.com/luongnv89/ahead-of-time",
+      "description": "Timestral forecast → Mistral agent prescription → human approval. Ahead of Time hackathon (Mistral × ClickHouse, Paris, Dec 5 2026).",
+      "language": "HTML",
+      "homepage": "",
+      "createdAt": "2026-12-05",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "sfm-website",
