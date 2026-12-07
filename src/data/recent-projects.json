@@ -28,7 +28,7 @@
       "language": "Python",
       "homepage": "http://luongnv.com/skills/",
       "createdAt": "2026-02-03",
-      "stars": 149,
+      "stars": 150,
       "forks": 21
     },
     {
@@ -58,7 +58,7 @@
       "language": "Python",
       "homepage": "https://music-cli.luongnv.com",
       "createdAt": "2025-12-29",
-      "stars": 97,
+      "stars": 98,
       "forks": 28
     },
     {
@@ -79,7 +79,7 @@
       "homepage": "http://luongnv.com/rex-extensions/",
       "createdAt": "2026-11-05",
       "stars": 30,
-      "forks": 1
+      "forks": 2
     },
     {
       "name": "vscode-markdown-preview",
