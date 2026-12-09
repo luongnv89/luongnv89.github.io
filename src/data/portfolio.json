@@ -4,8 +4,8 @@
       "name": "claude-howto",
       "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value",
       "language": "Python",
-      "stars": 47920,
-      "forks": 5795,
+      "stars": 47948,
+      "forks": 5802,
       "url": "https://github.com/luongnv89/claude-howto",
       "landingPage": "https://luongnv.com/claude-howto",
       "logo": "/images/projects/claude-howto.svg"
@@ -61,11 +61,11 @@
       "name": "music-cli",
       "description": "A command-line music player for coders — background daemon with radio streaming, local MP3s, and AI-generated music",
       "language": "Python",
-      "stars": 98,
+      "stars": 99,
       "url": "https://github.com/luongnv89/music-cli",
       "landingPage": "https://music-cli.luongnv.com",
       "logo": "/images/projects/music-cli.svg",
-      "forks": 28
+      "forks": 29
     },
     {
       "name": "ccl",
@@ -151,7 +151,7 @@
       "name": "vscode-markdown-preview",
       "description": "Clean, minimal markdown preview for VS Code inspired by Zed — syntax highlighting, Mermaid diagrams, KaTeX math, and interactive features",
       "language": "TypeScript",
-      "stars": 23,
+      "stars": 22,
       "url": "https://github.com/luongnv89/vscode-markdown-preview",
       "landingPage": "https://luongnv.com/vscode-markdown-preview",
       "logo": "/images/projects/vscode-markdown-preview.svg",

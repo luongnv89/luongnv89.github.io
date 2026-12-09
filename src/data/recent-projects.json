@@ -58,8 +58,8 @@
       "language": "Python",
       "homepage": "https://music-cli.luongnv.com",
       "createdAt": "2025-12-29",
-      "stars": 98,
-      "forks": 28
+      "stars": 99,
+      "forks": 29
     },
     {
       "name": "ccl",
@@ -88,7 +88,7 @@
       "language": "TypeScript",
       "homepage": "https://luongnv.com/vscode-markdown-preview/",
       "createdAt": "2026-02-17",
-      "stars": 23,
+      "stars": 22,
       "forks": 3
     },
     {
@@ -390,6 +390,16 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "posts",
+      "url": "https://github.com/luongnv89/posts",
+      "description": "Public copies of published blog posts (GitHub Pages)",
+      "language": "HTML",
+      "homepage": "",
+      "createdAt": "2026-12-08",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "ahead-of-time",
