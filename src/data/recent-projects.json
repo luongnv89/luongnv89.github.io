@@ -18,7 +18,7 @@
       "language": "TypeScript",
       "homepage": "",
       "createdAt": "2026-05-19",
-      "stars": 167,
+      "stars": 170,
       "forks": 35
     },
     {
@@ -78,7 +78,7 @@
       "language": "JavaScript",
       "homepage": "http://luongnv.com/rex-extensions/",
       "createdAt": "2026-11-05",
-      "stars": 30,
+      "stars": 31,
       "forks": 2
     },
     {
@@ -200,16 +200,6 @@
       "createdAt": "2026-02-02",
       "stars": 3,
       "forks": 0
-    },
-    {
-      "name": "llm-cli",
-      "url": "https://github.com/luongnv89/llm-cli",
-      "description": "A wrapper of llama.cpp for easier to use: find, download a model from hugging face, chat, get info, benchmark it.",
-      "language": "Shell",
-      "homepage": "",
-      "createdAt": "2025-12-09",
-      "stars": 2,
-      "forks": 2
     },
     {
       "name": "herdr-github",
