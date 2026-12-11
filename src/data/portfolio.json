@@ -4,8 +4,8 @@
       "name": "claude-howto",
       "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value",
       "language": "Python",
-      "stars": 47965,
-      "forks": 5802,
+      "stars": 47980,
+      "forks": 5801,
       "url": "https://github.com/luongnv89/claude-howto",
       "landingPage": "https://luongnv.com/claude-howto",
       "logo": "/images/projects/claude-howto.svg"
@@ -14,7 +14,7 @@
       "name": "agent-skill-manager",
       "description": "The universal skill manager for AI coding agents — install, audit, and manage reusable skills across Claude Code, Codex, and more",
       "language": "TypeScript",
-      "stars": 977,
+      "stars": 978,
       "url": "https://github.com/luongnv89/agent-skill-manager",
       "landingPage": "https://luongnv.com/asm",
       "logo": "/images/projects/agent-skill-manager.svg",
@@ -24,7 +24,7 @@
       "name": "skills",
       "description": "Supercharge your AI agents/bots with reusable skills",
       "language": "Python",
-      "stars": 150,
+      "stars": 151,
       "url": "https://github.com/luongnv89/skills",
       "logo": "/images/projects/skills.svg",
       "forks": 21
@@ -33,7 +33,7 @@
       "name": "pi-extensions",
       "description": "Collection of extensions and themes for Pi, the open-source coding agent",
       "language": "TypeScript",
-      "stars": 170,
+      "stars": 171,
       "forks": 35,
       "url": "https://github.com/luongnv89/pi-extensions",
       "logo": "/images/projects/pi-extensions.svg"
@@ -42,7 +42,7 @@
       "name": "rex-extensions",
       "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations",
       "language": "JavaScript",
-      "stars": 31,
+      "stars": 32,
       "forks": 2,
       "url": "https://github.com/luongnv89/rex-extensions",
       "logo": "/images/projects/rex-extensions.svg"
