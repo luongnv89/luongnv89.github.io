@@ -7,14 +7,15 @@ import { ThemeToggle } from '../ThemeToggle'
  * Root-relative hashes (`/#about`, not `#about`) so these still land on the
  * homepage section when the nav is rendered on a non-home route like /games.
  */
-const links = [
+const links: { label: string; href: string; route?: boolean }[] = [
   { label: 'About', href: '/#about' },
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
   { label: 'Automations', href: '/#automations' },
   { label: 'Open Source', href: '/#oss' },
   { label: 'Writing', href: '/#blog' },
-  { label: 'Games', href: '/games/', route: true },
+  { label: 'AI News', href: '/news/' },
+  { label: 'Podcast', href: '/podcast/' },
   { label: 'Contact', href: '/#contact' },
 ]
 
@@ -74,7 +75,7 @@ export function Nav() {
         </a>
 
         <div className="flex items-center gap-2">
-          <div className="hidden md:flex items-center gap-5 lg:gap-6 mr-2">
+          <div className="hidden lg:flex items-center gap-5 xl:gap-6 mr-2">
             {links.map(({ label, href, route }) =>
               route ? (
                 <AppLink key={label} to={href} className={linkClass}>
@@ -91,7 +92,7 @@ export function Nav() {
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
-            className="icon-btn md:hidden focus-ring"
+            className="icon-btn lg:hidden focus-ring"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
@@ -104,7 +105,7 @@ export function Nav() {
       {menuOpen && (
         <div
           id="mobile-nav"
-          className="md:hidden border-b border-[var(--border)] bg-[var(--bg-primary)] shadow-[0_20px_40px_-20px_rgba(0,0,0,.6)]"
+          className="lg:hidden border-b border-[var(--border)] bg-[var(--bg-primary)] shadow-[0_20px_40px_-20px_rgba(0,0,0,.6)]"
         >
           <nav className="container-custom flex flex-col py-3" aria-label="Mobile">
             {links.map(({ label, href, route }) =>
