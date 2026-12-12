@@ -19,7 +19,7 @@
       "homepage": "",
       "createdAt": "2026-05-19",
       "stars": 171,
-      "forks": 35
+      "forks": 36
     },
     {
       "name": "skills",
@@ -48,7 +48,7 @@
       "language": "Python",
       "homepage": "https://luongnv.com/context-stats",
       "createdAt": "2025-12-28",
-      "stars": 120,
+      "stars": 119,
       "forks": 11
     },
     {
@@ -380,6 +380,16 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "buildwiz-ai-show-media-2",
+      "url": "https://github.com/luongnv89/buildwiz-ai-show-media-2",
+      "description": "Episode audio for Build Wiz AI Show on luongnv.com/podcast (overflow, from 2026-12-11)",
+      "language": "",
+      "homepage": "",
+      "createdAt": "2026-12-11",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "posts",
