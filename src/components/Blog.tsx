@@ -3,6 +3,17 @@ import { SectionHeader } from './ui/SectionHeader'
 
 const posts = [
   {
+    title: 'Build Your Own AI Software Factory in 6 Steps, No Coding',
+    date: '2026-12-08',
+    excerpt: 'Six steps, a few Markdown files, and agents that keep working on your idea for days: set up a coding agent, asm and the IDD stack, copy the prompts, and let /auto-pilot open issues, test and merge while you test the results.',
+    url: 'https://medium.com/@luongnv89/build-your-own-ai-software-factory-in-6-steps-no-coding-2418501db078',
+    extraLinks: [
+      { label: 'Substack', url: 'https://luongnv89.substack.com/p/build-your-own-ai-software-factory' },
+      { label: 'X', url: 'https://x.com/luongnv89/status/2131795189287080369' },
+      { label: 'Blog', url: 'https://luongnv.com/posts/ai-software-factory-setup/' },
+    ],
+  },
+  {
     title: 'How I Use DeepSeek V4 Flash and GLM 5.3 Flash for Free (Every Day)',
     date: '2026-09-09',
     excerpt: 'A step-by-step setup — free Cline account, 9router, and your favourite harness — that gives you 15M tokens per model per day of GLM 5.3 Flash, DeepSeek V4 Flash and Longcat 2.0, wired into Claude Code, Codex or Pi.',
