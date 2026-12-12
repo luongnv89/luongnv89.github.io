@@ -11,7 +11,6 @@ const links: { label: string; href: string; route?: boolean }[] = [
   { label: 'About', href: '/#about' },
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
-  { label: 'Automations', href: '/#automations' },
   { label: 'Open Source', href: '/#oss' },
   { label: 'Writing', href: '/#blog' },
   { label: 'AI News', href: '/news/' },
