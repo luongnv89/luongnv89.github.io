@@ -11,6 +11,7 @@ const links = [
   { label: 'About', href: '/#about' },
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
+  { label: 'Automations', href: '/#automations' },
   { label: 'Open Source', href: '/#oss' },
   { label: 'Writing', href: '/#blog' },
   { label: 'Games', href: '/games/', route: true },

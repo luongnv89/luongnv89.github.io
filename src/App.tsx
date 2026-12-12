@@ -6,6 +6,7 @@ import { About } from './components/About'
 import { Focus } from './components/Focus'
 import { Research } from './components/Research'
 import { Products } from './components/Products'
+import { Automations } from './components/Automations'
 import { Portfolio } from './components/Portfolio'
 import { Games } from './components/Games'
 import { GamesPage } from './components/GamesPage'
@@ -41,6 +42,7 @@ function HomePage() {
         <Focus />
         <Research />
         <Products />
+        <Automations />
         <Portfolio />
         <Games />
         <Blog />

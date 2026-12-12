@@ -38,7 +38,7 @@ export function Portfolio() {
     <section id="oss" className="section">
       <div className="container-custom">
         <SectionHeader
-          index="05"
+          index="06"
           label="Open Source"
           title="Built in the open"
           lede="Tools I build in the open — for AI agent workflows, developer productivity, and everything in between."
