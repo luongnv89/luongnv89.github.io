@@ -8,7 +8,7 @@
       "language": "TypeScript",
       "homepage": "https://luongnv.com/asm",
       "createdAt": "2026-03-11",
-      "stars": 978,
+      "stars": 979,
       "forks": 83
     },
     {
@@ -698,16 +698,6 @@
       "language": "Python",
       "homepage": "",
       "createdAt": "2026-01-25",
-      "stars": 0,
-      "forks": 0
-    },
-    {
-      "name": "money-mind",
-      "url": "https://github.com/luongnv89/money-mind",
-      "description": "The Free & Private way to understand your money flow",
-      "language": "TypeScript",
-      "homepage": "",
-      "createdAt": "2025-12-12",
       "stars": 0,
       "forks": 0
     }
