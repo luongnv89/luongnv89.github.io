@@ -62,6 +62,16 @@
       "forks": 29
     },
     {
+      "name": "rex-extensions",
+      "url": "https://github.com/luongnv89/rex-extensions",
+      "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations, same-machine ssh tabs",
+      "language": "JavaScript",
+      "homepage": "http://luongnv.com/rex-extensions/",
+      "createdAt": "2026-11-05",
+      "stars": 44,
+      "forks": 2
+    },
+    {
       "name": "ccl",
       "url": "https://github.com/luongnv89/ccl",
       "description": "Hit your limit? Need privacy? Just swap the model, everything else stays",
@@ -70,16 +80,6 @@
       "createdAt": "2026-04-09",
       "stars": 39,
       "forks": 1
-    },
-    {
-      "name": "rex-extensions",
-      "url": "https://github.com/luongnv89/rex-extensions",
-      "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations, same-machine ssh tabs",
-      "language": "JavaScript",
-      "homepage": "http://luongnv.com/rex-extensions/",
-      "createdAt": "2026-11-05",
-      "stars": 32,
-      "forks": 2
     },
     {
       "name": "vscode-markdown-preview",
@@ -98,7 +98,7 @@
       "language": "Python",
       "homepage": "http://luongnv.com/idd/",
       "createdAt": "2026-03-20",
-      "stars": 17,
+      "stars": 18,
       "forks": 2
     },
     {
@@ -139,7 +139,7 @@
       "homepage": "http://luongnv.com/mdoctor/",
       "createdAt": "2026-02-12",
       "stars": 6,
-      "forks": 0
+      "forks": 1
     },
     {
       "name": "repo-insights",
