@@ -4,8 +4,8 @@
       "name": "claude-howto",
       "description": "A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value",
       "language": "Python",
-      "stars": 48031,
-      "forks": 5811,
+      "stars": 48042,
+      "forks": 5810,
       "url": "https://github.com/luongnv89/claude-howto",
       "landingPage": "https://luongnv.com/claude-howto",
       "logo": "/images/projects/claude-howto.svg"
@@ -24,7 +24,7 @@
       "name": "skills",
       "description": "Supercharge your AI agents/bots with reusable skills",
       "language": "Python",
-      "stars": 151,
+      "stars": 152,
       "url": "https://github.com/luongnv89/skills",
       "logo": "/images/projects/skills.svg",
       "forks": 21
@@ -42,7 +42,7 @@
       "name": "rex-extensions",
       "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations",
       "language": "JavaScript",
-      "stars": 44,
+      "stars": 46,
       "forks": 2,
       "url": "https://github.com/luongnv89/rex-extensions",
       "logo": "/images/projects/rex-extensions.svg"
@@ -110,7 +110,7 @@
       "name": "freetokens",
       "description": "Hand-verified free AI credits and token offers, aggregated in one catalog",
       "language": "TypeScript",
-      "stars": 14,
+      "stars": 15,
       "forks": 3,
       "url": "https://github.com/luongnv89/freetokens",
       "landingPage": "https://freetokens.custats.info/",
