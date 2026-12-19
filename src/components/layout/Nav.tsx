@@ -59,10 +59,16 @@ export function Nav() {
   return (
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-colors duration-200 ${
-        scrolled || menuOpen
-          ? 'border-b border-[var(--border)] bg-[var(--bg-primary)]/80 backdrop-blur-md'
-          : ''
+        scrolled || menuOpen ? 'border-b border-[var(--border)] backdrop-blur-lg' : ''
       }`}
+      // Tailwind cannot apply an opacity modifier to a CSS-variable colour
+      // (bg-[var(--bg-primary)]/90 generates no rule), which left the header
+      // transparent over light imagery (#64). color-mix is theme-aware.
+      style={
+        scrolled || menuOpen
+          ? { backgroundColor: 'color-mix(in srgb, var(--bg-primary) 90%, transparent)' }
+          : undefined
+      }
     >
       <nav className="container-custom flex h-16 items-center justify-between" aria-label="Main">
         <a href="/#home" className="flex items-center gap-2 focus-ring rounded-md">

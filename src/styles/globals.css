@@ -9,12 +9,17 @@
     --bg-tertiary: #eeeeea;
     --text-primary: #101214;
     --text-secondary: #4a5058;
-    --text-muted: #6b7280;
+    /* Muted meets WCAG AA (>=4.5:1) on all three backgrounds (#64) */
+    --text-muted: #5b626b;
     --border: #e3e4df;
     --border-hover: #cfd1cb;
     --accent: #059033;
     --accent-text: #046c25;
     --accent-hover: #047528;
+    /* Filled primary CTA (#64): white on fill is 5.87:1, hover 6.61:1 */
+    --accent-fill: #047528;
+    --accent-fill-hover: #046c25;
+    --accent-on: #ffffff;
     --accent-glow: rgba(5, 144, 51, 0.12);
     --accent-dim: rgba(5, 144, 51, 0.06);
     --grid-dot: rgba(16, 18, 20, 0.14);
@@ -26,12 +31,17 @@
     --bg-tertiary: #181c23;
     --text-primary: #f2f3f0;
     --text-secondary: #a7adb3;
-    --text-muted: #7d848c;
+    /* Muted meets WCAG AA (>=4.5:1) on all three backgrounds (#64) */
+    --text-muted: #8a929b;
     --border: #1f242c;
     --border-hover: #2e353f;
     --accent: #00ff41;
     --accent-text: #00ff41;
     --accent-hover: #33ff66;
+    /* Filled primary CTA (#64): near-black on fill is 14.25:1 */
+    --accent-fill: #00ff41;
+    --accent-fill-hover: #33ff66;
+    --accent-on: #0b0d10;
     --accent-glow: rgba(0, 255, 65, 0.12);
     --accent-dim: rgba(0, 255, 65, 0.07);
     --grid-dot: rgba(190, 205, 195, 0.28);
@@ -79,15 +89,17 @@
     border-color: var(--border-hover);
   }
 
+  /* Filled in both themes so the primary action stays dominant (#64) */
   .btn-primary {
     @apply inline-flex items-center gap-2 h-11 px-5 rounded-lg border font-medium transition-all duration-200;
-    border-color: var(--accent);
-    color: var(--accent-text);
+    background-color: var(--accent-fill);
+    border-color: var(--accent-fill);
+    color: var(--accent-on);
   }
 
   .btn-primary:hover {
-    background-color: var(--accent-dim);
-    border-color: var(--accent-hover);
+    background-color: var(--accent-fill-hover);
+    border-color: var(--accent-fill-hover);
   }
 
   .btn-secondary {
