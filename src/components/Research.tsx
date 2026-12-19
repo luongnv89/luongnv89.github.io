@@ -72,21 +72,31 @@ const publications: Publication[] = [
     venue: 'IFIP IoT',
     year: 2024,
     title: 'SINDIT: A Framework for Knowledge Graph-Based Digital Twins in Smart Manufacturing',
+    links: [{ label: 'DOI', url: 'https://doi.org/10.1007/978-3-031-82065-6_4' }],
   },
   {
     venue: 'QUATIC',
     year: 2022,
     title: 'Digital Twin for IoT Environments: A Testing and Simulation Tool',
+    links: [
+      { label: 'DOI', url: 'https://doi.org/10.1007/978-3-031-14179-9_14' },
+      { label: 'HAL', url: 'https://hal.science/hal-04039592' },
+    ],
   },
   {
     venue: 'Book chapter',
     year: 2021,
     title: 'Validation, Verification and Root-Cause Analysis — DevOps for Trustworthy Smart IoT Systems',
+    links: [{ label: 'DOI', url: 'https://doi.org/10.1561/9781680838251.ch8' }],
   },
   {
     venue: 'IEEE TIFS',
     year: 2019,
     title: 'Reliable Detection of Interest Flooding Attack in Real Deployment of Named Data Networking',
+    links: [
+      { label: 'DOI', url: 'https://doi.org/10.1109/TIFS.2019.2899247' },
+      { label: 'HAL', url: 'https://hal.science/hal-02068457' },
+    ],
   },
   {
     venue: 'IEEE WF-IoT',

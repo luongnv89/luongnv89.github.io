@@ -8,15 +8,20 @@ interface NavLink {
 }
 
 /** Root-relative so they work from non-home routes (e.g. /games) too. */
+// Homepage sections in section order (same set as the header, #67),
+// plus the standalone pages.
 const siteLinks: NavLink[] = [
   { label: 'About', href: '/#about' },
-  { label: 'Focus', href: '/#skills' },
+  { label: 'Focus', href: '/#focus' },
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
-  { label: 'Open Source', href: '/#oss' },
+  { label: 'Automations', href: '/#automations' },
+  { label: 'Open Source', href: '/#open-source' },
   { label: 'All Projects', href: '/projects/', route: true },
   { label: 'Games', href: '/games/', route: true },
-  { label: 'Writing', href: '/#blog' },
+  { label: 'Writing', href: '/#writing' },
+  { label: 'AI News', href: '/news/' },
+  { label: 'Podcast', href: '/podcast/' },
   { label: 'Contact', href: '/#contact' },
 ]
 

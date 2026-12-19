@@ -120,7 +120,7 @@ const llms = `# Luong Nguyen
   Portfolio of an Agentic AI & Security Engineer in Paris
 - [About](${SITE}/#about)
   Background, 15+ years of experience, Senior Software Engineer at Montimage
-- [Focus](${SITE}/#skills)
+- [Focus](${SITE}/#focus)
   AI Agents · Agent Skills · Security, and the IDD method used to build the apps
 - [Research](${SITE}/#research)
   Security R&D at Montimage: MCP servers, deep packet inspection, digital twins, EU projects and publications
@@ -206,7 +206,7 @@ ${gameList}
   ${SITE}
 - [LinkedIn](https://linkedin.com/in/luongnv89)
   Professional profile and updates
-- [X / Twitter](https://twitter.com/luongnv89)
+- [X](https://x.com/luongnv89)
   Short updates on AI and tooling
 
 ## Optional

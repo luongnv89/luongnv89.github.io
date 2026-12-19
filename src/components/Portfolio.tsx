@@ -47,7 +47,9 @@ export function Portfolio() {
   const shownCount = flagships.length + featuredOssProjects.length
 
   return (
-    <section id="oss" className="section">
+    <section id="open-source" className="section">
+      {/* Legacy anchor alias: /#oss predates the Open Source label (#67). */}
+      <span id="oss" aria-hidden className="block h-0 scroll-mt-20" />
       <div className="container-custom">
         <SectionHeader
           index="06"
