@@ -343,7 +343,14 @@ async function main() {
   const totalStars = allRepos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
   const totalForks = allRepos.reduce((s, r) => s + (r.forks_count || 0), 0);
 
-  if (userStats && allRepos.length > 0) {
+  // Only overwrite the seed with a complete pass: fetchAllRepos stops at the
+  // first failed page, so a partial list would silently undercount totals.
+  if (
+    userStats &&
+    Number.isFinite(userStats.followers) &&
+    Number.isFinite(userStats.public_repos) &&
+    allRepos.length >= userStats.public_repos
+  ) {
     const heroStats = {
       totalStars,
       totalForks,
