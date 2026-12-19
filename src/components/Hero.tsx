@@ -156,7 +156,7 @@ export function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             className="icon-btn focus-ring"
-            aria-label={label}
+            aria-label={`Luong Nguyen on ${label}`}
           >
             <Icon size={18} />
           </a>

@@ -61,7 +61,7 @@ export function Portfolio() {
           {flagships.map((project) => (
             <div
               key={project.name}
-              className="group flex flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] transition-all duration-200 hover:border-[var(--border-hover)] hover:shadow-[0_24px_48px_-28px_rgba(0,0,0,.7)]"
+              className="group flex flex-col overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--border-hover)] hover:shadow-[0_24px_48px_-28px_rgba(0,0,0,.7)]"
             >
               <a
                 href={project.landingPage ?? project.url}
@@ -117,7 +117,8 @@ export function Portfolio() {
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                      aria-label={`${project.displayName} on GitHub`}
+                      className="inline-flex items-center gap-1.5 rounded-md font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors focus-ring"
                     >
                       <Github size={15} />
                       GitHub
@@ -127,7 +128,8 @@ export function Portfolio() {
                         href={project.landingPage}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                        aria-label={`${project.displayName} — visit website`}
+                        className="inline-flex items-center gap-1.5 rounded-md font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors focus-ring"
                       >
                         <ExternalLink size={15} />
                         Website

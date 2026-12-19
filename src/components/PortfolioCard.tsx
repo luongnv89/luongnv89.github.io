@@ -83,6 +83,7 @@ export function PortfolioRow({ project }: { project: PortfolioProject }) {
       href={project.landingPage ?? project.url}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={`${title} — visit website`}
       className="group flex items-center gap-4 px-4 py-3.5 hover:bg-[var(--bg-tertiary)] transition-colors focus-ring"
     >
       {body}

@@ -48,7 +48,7 @@ export function Blog() {
                     href={post.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-base md:text-lg font-medium leading-snug text-[var(--text-primary)] hover:underline decoration-[var(--border-hover)] underline-offset-4 focus-ring"
+                    className="rounded-md text-base md:text-lg font-medium leading-snug text-[var(--text-primary)] decoration-[var(--accent)] decoration-2 underline-offset-4 hover:underline focus-visible:underline focus-ring"
                   >
                     {post.title}
                   </a>
@@ -65,7 +65,8 @@ export function Blog() {
                             href={link.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="hover:underline decoration-[var(--border-hover)] underline-offset-2"
+                            aria-label={`${post.title} on ${link.label}`}
+                            className="rounded-sm hover:text-[var(--text-primary)] hover:underline decoration-[var(--accent)] underline-offset-2 focus-ring"
                           >
                             {link.label}
                           </a>
