@@ -43,6 +43,7 @@ const add = (loc, { lastmod, changefreq, priority } = {}) =>
 
 // Homepage + daily automations change constantly; build date is honest.
 add(`${SITE}/`, { lastmod: today, changefreq: 'weekly', priority: '1.0' })
+add(`${SITE}/projects/`, { lastmod: today, changefreq: 'weekly', priority: '0.8' })
 add(`${SITE}/news/`, { lastmod: today, changefreq: 'daily', priority: '0.8' })
 add(`${SITE}/podcast/`, { lastmod: today, changefreq: 'daily', priority: '0.8' })
 add(`${SITE}/cv/Luong_NGUYEN_CV.html`, { changefreq: 'monthly', priority: '0.9' })
@@ -147,6 +148,9 @@ const llms = `# Luong Nguyen
   IEEE WF-IoT 2014 paper
 
 ## OSS Projects
+
+- [All projects](${SITE}/projects/)
+  Full catalog of ${projects.length} open-source projects; the homepage shows a curated set
 
 - [claude-howto](https://github.com/luongnv89/claude-howto)
   Visual guide to Claude Code — ${claudeHowtoStarsK}k+ stars

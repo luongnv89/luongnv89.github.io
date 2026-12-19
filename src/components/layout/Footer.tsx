@@ -14,6 +14,7 @@ const siteLinks: NavLink[] = [
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
   { label: 'Open Source', href: '/#oss' },
+  { label: 'All Projects', href: '/projects/', route: true },
   { label: 'Games', href: '/games/', route: true },
   { label: 'Writing', href: '/#blog' },
   { label: 'Contact', href: '/#contact' },
