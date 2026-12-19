@@ -81,7 +81,8 @@ export function Footer({ className = '' }: FooterProps) {
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={linkClass}
+                    aria-label={`Luong Nguyen on ${label}`}
+                    className={`${linkClass} rounded-sm focus-ring`}
                   >
                     {label}
                   </a>

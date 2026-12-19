@@ -109,9 +109,9 @@ const euProjects = [
 ]
 
 const inlineLinkClass =
-  'inline-flex items-center gap-1 hover:text-[var(--text-primary)] hover:underline decoration-[var(--border-hover)] underline-offset-2'
+  'inline-flex items-center gap-1 rounded-sm hover:text-[var(--text-primary)] hover:underline decoration-[var(--accent)] underline-offset-2 focus-ring'
 
-function InlineLinks({ links }: { links: Array<{ label: string; url: string }> }) {
+function InlineLinks({ links, context }: { links: Array<{ label: string; url: string }>; context: string }) {
   return (
     <p className="mt-2 font-mono text-xs text-[var(--text-muted)]">
       {links.map((link, i) => (
@@ -121,6 +121,7 @@ function InlineLinks({ links }: { links: Array<{ label: string; url: string }> }
             href={link.url}
             target={link.url.startsWith('/') ? undefined : '_blank'}
             rel={link.url.startsWith('/') ? undefined : 'noopener noreferrer'}
+            aria-label={`${context} — ${link.label}`}
             className={inlineLinkClass}
           >
             {link.label}
@@ -163,7 +164,7 @@ export function Research() {
                 <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)]">
                   {description}
                 </p>
-                {links && <InlineLinks links={links} />}
+                {links && <InlineLinks links={links} context={title} />}
               </div>
             ))}
           </div>
@@ -179,7 +180,7 @@ export function Research() {
                   <p className="text-sm md:text-base leading-snug text-[var(--text-primary)]">
                     {title}
                   </p>
-                  {links && <InlineLinks links={links} />}
+                  {links && <InlineLinks links={links} context={title} />}
                 </div>
               </li>
             ))}
