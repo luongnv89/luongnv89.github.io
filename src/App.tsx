@@ -9,6 +9,7 @@ import { Products } from './components/Products'
 import { Automations } from './components/Automations'
 import { Portfolio } from './components/Portfolio'
 import { GamesPage } from './components/GamesPage'
+import { ProjectsPage } from './components/ProjectsPage'
 import { NotFound } from './components/NotFound'
 import { Blog } from './components/Blog'
 import { Contact } from './components/Contact'
@@ -57,7 +58,9 @@ function App() {
     ? <HomePage />
     : pathname === '/games'
       ? <GamesPage />
-      : <NotFound />
+      : pathname === '/projects'
+        ? <ProjectsPage />
+        : <NotFound />
 
   return (
     <div className="min-h-screen bg-[var(--bg-primary)] relative">

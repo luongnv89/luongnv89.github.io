@@ -6,13 +6,14 @@
  * #root (AI crawlers do not run JavaScript) and /games/ has no file at all —
  * it fell through to 404.html and answered crawlers with HTTP 404.
  *
- * Writes dist/index.html (route `/`) and dist/games/index.html (route `/games`),
- * each with `data-prerendered` so src/main.tsx knows it may hydrate.
+ * Writes dist/index.html (route `/`), dist/games/index.html (route `/games`)
+ * and dist/projects/index.html (route `/projects`), each with
+ * `data-prerendered` so src/main.tsx knows it may hydrate.
  */
 import { createServer } from 'vite'
 import react from '@vitejs/plugin-react'
 import { execSync } from 'child_process'
-import { readFileSync, writeFileSync } from 'fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'fs'
 import { dirname, resolve } from 'path'
 import { fileURLToPath } from 'url'
 
@@ -50,45 +51,68 @@ try {
   writeFileSync(resolve(dist, 'index.html'), inject(template, '/'))
   console.log('[prerender] /  -> dist/index.html')
 
-  const { games } = JSON.parse(readFileSync(resolve(root, 'src/data/games.json'), 'utf-8'))
-  const url = `${SITE}/games/`
-  const title = 'Games | Luong Nguyen'
-  const desc = `${games.length} free browser games by Luong Nguyen: nothing to install, click one and play. Three.js and canvas games from Elemental Tetris 3D to Neon Snake.`
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 
-  let gamesHtml = template
-    // The homepage's ProfilePage/WebSite JSON-LD describes `/`, not this page.
-    .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
-    .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
-    .replace(/(<meta (?:name|property)="(?:title|og:title|twitter:title)" content=")[^"]*"/g, `$1${esc(title)}"`)
-    .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"/g, `$1${esc(desc)}"`)
-    .replace(/(<meta (?:name|property)="(?:og:url|twitter:url)" content=")[^"]*"/g, `$1${url}"`)
-    .replace(/<link rel="canonical" href="[^"]*"/, `<link rel="canonical" href="${url}"`)
-  const collection = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    '@id': `${url}#page`,
-    url,
-    name: title,
-    description: desc,
-    isPartOf: { '@id': `${SITE}/#website` },
-    author: { '@id': `${SITE}/#person` },
-    mainEntity: {
-      '@type': 'ItemList',
-      itemListElement: games.map((g, i) => ({
-        '@type': 'ListItem',
-        position: i + 1,
-        url: `${SITE}/games/${g.slug}/`,
-        name: g.title,
-      })),
-    },
+  // Collection page (games, projects): homepage meta/JSON-LD rewritten for
+  // the route, with an ItemList of its entries.
+  const collectionPage = ({ route, title, desc, items }) => {
+    const url = `${SITE}${route}/`
+    let html = template
+      // The homepage's ProfilePage/WebSite JSON-LD describes `/`, not this page.
+      .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+      .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
+      .replace(/(<meta (?:name|property)="(?:title|og:title|twitter:title)" content=")[^"]*"/g, `$1${esc(title)}"`)
+      .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"/g, `$1${esc(desc)}"`)
+      .replace(/(<meta (?:name|property)="(?:og:url|twitter:url)" content=")[^"]*"/g, `$1${url}"`)
+      .replace(/<link rel="canonical" href="[^"]*"/, `<link rel="canonical" href="${url}"`)
+    const collection = {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      '@id': `${url}#page`,
+      url,
+      name: title,
+      description: desc,
+      isPartOf: { '@id': `${SITE}/#website` },
+      author: { '@id': `${SITE}/#person` },
+      mainEntity: {
+        '@type': 'ItemList',
+        itemListElement: items.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          url: item.url,
+          name: item.name,
+        })),
+      },
+    }
+    html = html.replace(
+      '</head>',
+      `<script type="application/ld+json">${JSON.stringify(collection)}</script>\n</head>`
+    )
+    mkdirSync(resolve(dist, route.slice(1)), { recursive: true })
+    writeFileSync(resolve(dist, route.slice(1), 'index.html'), inject(html, route))
+    console.log(`[prerender] ${route} -> dist${route}/index.html`)
   }
-  gamesHtml = gamesHtml.replace(
-    '</head>',
-    `<script type="application/ld+json">${JSON.stringify(collection)}</script>\n</head>`
+
+  const { games } = JSON.parse(readFileSync(resolve(root, 'src/data/games.json'), 'utf-8'))
+  collectionPage({
+    route: '/games',
+    title: 'Games | Luong Nguyen',
+    desc: `${games.length} free browser games by Luong Nguyen: nothing to install, click one and play. Three.js and canvas games from Elemental Tetris 3D to Neon Snake.`,
+    items: games.map((g) => ({ url: `${SITE}/games/${g.slug}/`, name: g.title })),
+  })
+
+  const { projects } = JSON.parse(
+    readFileSync(resolve(root, 'src/data/portfolio.json'), 'utf-8')
   )
-  writeFileSync(resolve(dist, 'games/index.html'), inject(gamesHtml, '/games'))
-  console.log('[prerender] /games -> dist/games/index.html')
+  collectionPage({
+    route: '/projects',
+    title: 'Projects | Luong Nguyen',
+    desc: `All ${projects.length} open-source projects by Luong Nguyen, from claude-howto and asm to small experiments in AI agent tooling and developer productivity.`,
+    items: projects.map((p) => ({
+      url: p.landingPage ?? p.url,
+      name: p.name === 'agent-skill-manager' ? 'asm' : p.name,
+    })),
+  })
 } finally {
   await vite.close()
 }

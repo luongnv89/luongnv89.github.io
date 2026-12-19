@@ -37,6 +37,9 @@
 
 ## OSS Projects
 
+- [All projects](https://luongnv.com/projects/)
+  Full catalog of 32 open-source projects; the homepage shows a curated set
+
 - [claude-howto](https://github.com/luongnv89/claude-howto)
   Visual guide to Claude Code — 48k+ stars
 - [asm — agent-skill-manager](https://github.com/luongnv89/agent-skill-manager)

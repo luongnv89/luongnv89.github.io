@@ -1,14 +1,23 @@
-import { Star, GitFork, ExternalLink, Github } from 'lucide-react'
+import { Star, GitFork, ExternalLink, Github, ArrowRight } from 'lucide-react'
 import { PortfolioRow } from './PortfolioCard'
 import { SectionHeader } from './ui/SectionHeader'
+import { AppLink } from '@/lib/router'
 import { formatCount } from '@/lib/utils'
 import portfolioData from '@/data/portfolio.json'
 
 /** Repos rendered as large flagship cards with screenshots. */
 const FLAGSHIP_NAMES = ['claude-howto', 'agent-skill-manager']
 
-/** First N remaining entries are shown in the list; the rest hide behind "Show more". */
-const FEATURED_OSS_LIMIT = 13
+/**
+ * Projects whose canonical card already lives in Products/Automations (#56):
+ * music-cli is the Products "music" card, freetokens is Automations
+ * "Token Hunter", news is Automations "The AI Gazette". One full card per
+ * project on the homepage; these stay reachable on /projects.
+ */
+const CANONICAL_ELSEWHERE = ['music-cli', 'freetokens', 'news']
+
+/** Curated homepage subset; the long tail lives on /projects (#56). */
+const FEATURED_OSS_LIMIT = 8
 
 const flagshipMeta: Record<string, { headline: string; screenshot: string }> = {
   'claude-howto': {
@@ -30,9 +39,12 @@ export function Portfolio() {
       ...flagshipMeta[p.name],
     }))
 
-  const rest = portfolioData.projects.filter((p) => !FLAGSHIP_NAMES.includes(p.name))
+  const rest = portfolioData.projects.filter(
+    (p) => !FLAGSHIP_NAMES.includes(p.name) && !CANONICAL_ELSEWHERE.includes(p.name)
+  )
   const featuredOssProjects = rest.slice(0, FEATURED_OSS_LIMIT)
-  const remainingOssProjects = rest.slice(FEATURED_OSS_LIMIT)
+  const totalProjects = portfolioData.projects.length
+  const shownCount = flagships.length + featuredOssProjects.length
 
   return (
     <section id="oss" className="section">
@@ -128,26 +140,25 @@ export function Portfolio() {
           ))}
         </div>
 
-        {/* Project list */}
+        {/* Curated project list; long tail on /projects (#56) */}
         <div className="rounded-xl border border-[var(--border)] bg-[var(--bg-secondary)] divide-y divide-[var(--border)] overflow-hidden">
           {featuredOssProjects.map((project) => (
             <PortfolioRow key={`oss-${project.name}`} project={project} />
           ))}
-
-          {remainingOssProjects.length > 0 && (
-            <details>
-              <summary className="px-4 py-3 text-sm font-medium text-[var(--text-primary)] cursor-pointer list-none flex items-center justify-between hover:bg-[var(--bg-tertiary)] transition-colors focus-ring">
-                <span>Show {remainingOssProjects.length} more projects</span>
-                <span className="font-mono text-xs text-[var(--text-muted)]">+</span>
-              </summary>
-              <div className="divide-y divide-[var(--border)] border-t border-[var(--border)]">
-                {remainingOssProjects.map((project) => (
-                  <PortfolioRow key={`oss-more-${project.name}`} project={project} />
-                ))}
-              </div>
-            </details>
-          )}
         </div>
+
+        <p className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-[var(--text-secondary)]">
+          <span>
+            Showing {shownCount} of {totalProjects} projects
+          </span>
+          <AppLink
+            to="/projects/"
+            className="inline-flex items-center gap-1.5 font-medium text-[var(--text-primary)] underline decoration-[var(--border-hover)] underline-offset-4 hover:decoration-[var(--accent)] focus-ring rounded-md"
+          >
+            View all projects
+            <ArrowRight size={15} aria-hidden="true" />
+          </AppLink>
+        </p>
       </div>
     </section>
   )
