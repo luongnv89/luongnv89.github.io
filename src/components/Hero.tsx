@@ -122,21 +122,31 @@ export function Hero() {
         ))}
       </div>
 
-      <div className="reveal reveal-5 mt-10 flex flex-wrap justify-center gap-4">
-        <a href="#products" className="btn-primary">
-          See my work
-          <ArrowDown size={16} />
-        </a>
+      <div className="reveal reveal-5 mt-10 flex flex-wrap items-center justify-center gap-4">
         <a
           href="https://luongnv.com/claude-howto"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-link"
+          className="btn-primary"
         >
-          Read the Claude Code guide
+          Read claude-howto
           <ArrowUpRight size={16} />
         </a>
+        <a href="#products" className="btn-secondary">
+          See my work
+          <ArrowDown size={16} />
+        </a>
       </div>
+
+      <p className="reveal reveal-6 mt-5 font-mono text-sm text-[var(--text-muted)]">
+        Get in touch:{' '}
+        <a
+          href="mailto:contact@luongnv.com"
+          className="text-[var(--text-primary)] underline decoration-[var(--border-hover)] underline-offset-4 hover:decoration-[var(--accent)]"
+        >
+          contact@luongnv.com
+        </a>
+      </p>
 
       <div className="reveal reveal-6 mt-10 flex justify-center gap-3">
         {socials.map(({ icon: Icon, url, label }) => (
