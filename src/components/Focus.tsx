@@ -52,7 +52,9 @@ const areas = [
 
 export function Focus() {
   return (
-    <section id="skills" className="section">
+    <section id="focus" className="section">
+      {/* Legacy anchor alias: /#skills predates the Focus label (#67). */}
+      <span id="skills" aria-hidden className="block h-0 scroll-mt-20" />
       <div className="container-custom">
         <SectionHeader
           index="02"

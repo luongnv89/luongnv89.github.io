@@ -8,7 +8,7 @@
   Portfolio of an Agentic AI & Security Engineer in Paris
 - [About](https://luongnv.com/#about)
   Background, 15+ years of experience, Senior Software Engineer at Montimage
-- [Focus](https://luongnv.com/#skills)
+- [Focus](https://luongnv.com/#focus)
   AI Agents · Agent Skills · Security, and the IDD method used to build the apps
 - [Research](https://luongnv.com/#research)
   Security R&D at Montimage: MCP servers, deep packet inspection, digital twins, EU projects and publications
@@ -136,7 +136,7 @@ Latest writing (newest 2026-12-08):
   https://luongnv.com
 - [LinkedIn](https://linkedin.com/in/luongnv89)
   Professional profile and updates
-- [X / Twitter](https://twitter.com/luongnv89)
+- [X](https://x.com/luongnv89)
   Short updates on AI and tooling
 
 ## Optional

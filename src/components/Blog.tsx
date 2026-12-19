@@ -8,7 +8,9 @@ const posts = postsData.posts
 
 export function Blog() {
   return (
-    <section id="blog" className="section">
+    <section id="writing" className="section">
+      {/* Legacy anchor alias: /#blog predates the Writing label (#67). */}
+      <span id="blog" aria-hidden className="block h-0 scroll-mt-20" />
       <div className="container-custom grid grid-cols-1 lg:grid-cols-12 gap-12">
         <div className="lg:col-span-4">
           <SectionHeader

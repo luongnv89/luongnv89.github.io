@@ -7,14 +7,16 @@ import { ThemeToggle } from '../ThemeToggle'
  * Root-relative hashes (`/#about`, not `#about`) so these still land on the
  * homepage section when the nav is rendered on a non-home route like /games.
  */
+// Same section set, in section order, as the footer Site list (#67).
+// AI News / Podcast live in the footer and the Automations section.
 const links: { label: string; href: string; route?: boolean }[] = [
   { label: 'About', href: '/#about' },
+  { label: 'Focus', href: '/#focus' },
   { label: 'Research', href: '/#research' },
   { label: 'Products', href: '/#products' },
-  { label: 'Open Source', href: '/#oss' },
-  { label: 'Writing', href: '/#blog' },
-  { label: 'AI News', href: '/news/' },
-  { label: 'Podcast', href: '/podcast/' },
+  { label: 'Automations', href: '/#automations' },
+  { label: 'Open Source', href: '/#open-source' },
+  { label: 'Writing', href: '/#writing' },
   { label: 'Contact', href: '/#contact' },
 ]
 
