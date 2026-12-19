@@ -28,6 +28,9 @@ const DATA_FILES = [
 ];
 
 const RECENT_FILE = join(__dirname, '../src/data/recent-projects.json');
+// Build-time hero stats seed (#54): Hero renders these in first paint and
+// refreshes from the live API after load, so keep them current here.
+const HERO_STATS_FILE = join(__dirname, '../src/data/github-stats.json');
 const RECENT_WINDOW_DAYS = 365;
 
 // Rate limiting configuration
@@ -338,6 +341,18 @@ async function main() {
   ]);
 
   const totalStars = allRepos.reduce((s, r) => s + (r.stargazers_count || 0), 0);
+  const totalForks = allRepos.reduce((s, r) => s + (r.forks_count || 0), 0);
+
+  if (userStats && allRepos.length > 0) {
+    const heroStats = {
+      totalStars,
+      totalForks,
+      followers: userStats.followers,
+      publicRepos: userStats.public_repos,
+    };
+    writeFileSync(HERO_STATS_FILE, JSON.stringify(heroStats) + '\n');
+    console.log('  ✅ github-stats.json — written');
+  }
 
   if (userStats) {
     console.log('');

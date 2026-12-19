@@ -140,11 +140,11 @@
     color: var(--accent-text);
   }
 
-  /* Entrance animation — applies at staggered delays via .reveal-N */
+  /* Entrance animation — applies at staggered delays via .reveal-N.
+     Content is visible in first paint (#54): the animation only eases
+     position, never opacity, so nothing starts blank or dimmed. */
   .reveal {
-    opacity: 0;
-    transform: translateY(12px);
-    animation: reveal 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+    animation: reveal 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   }
 
   .reveal-1 { animation-delay: 60ms; }
@@ -155,8 +155,10 @@
   .reveal-6 { animation-delay: 360ms; }
 
   @keyframes reveal {
+    from {
+      transform: translateY(8px);
+    }
     to {
-      opacity: 1;
       transform: translateY(0);
     }
   }
@@ -223,8 +225,15 @@ summary::-webkit-details-marker {
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  /* No entrance offset at all under reduced motion (#54). */
+  .reveal {
+    animation: none !important;
+    transform: none !important;
   }
 }
