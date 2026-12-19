@@ -5,10 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/copy-cv-files.js && tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/generate-agent-files.mjs && node scripts/copy-cv-files.js && tsc -b && vite build && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "update-stats": "node scripts/update-stats.js"
+    "update-stats": "node scripts/update-stats.js",
+    "generate-agent-files": "node scripts/generate-agent-files.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

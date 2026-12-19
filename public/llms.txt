@@ -1,6 +1,6 @@
 # Luong Nguyen
 
-> Agentic AI & Security Engineer with 15+ years of experience; Senior Software Engineer at Montimage, Paris, leading European R&D projects in cybersecurity, digital twins and applied AI. Focus: AI agents, agent skills and security. Creator of claude-howto (40k+ stars) and asm; builds apps with Intention-Driven Development (IDD) run by agents.
+> Agentic AI & Security Engineer with 15+ years of experience; Senior Software Engineer at Montimage, Paris, leading European R&D projects in cybersecurity, digital twins and applied AI. Focus: AI agents, agent skills and security. Creator of claude-howto (48k+ stars; 50,056 GitHub stars in total) and asm; builds apps with Intention-Driven Development (IDD) run by agents.
 
 ## About
 
@@ -13,7 +13,14 @@
 - [Research](https://luongnv.com/#research)
   Security R&D at Montimage: MCP servers, deep packet inspection, digital twins, EU projects and publications
 - [GitHub](https://github.com/luongnv89)
-  Open-source projects and contributions
+  Open-source projects and contributions (50,056 stars, 1,196 followers, 177 public repos)
+
+## Automations
+
+- [The AI Gazette](https://luongnv.com/news/)
+  Agent-written AI news newspaper, new editions twice a day
+- [Build Wiz AI Podcasts](https://luongnv.com/podcast/)
+  Four AI-voiced podcast shows made with DropCast
 
 ## Research
 
@@ -31,7 +38,7 @@
 ## OSS Projects
 
 - [claude-howto](https://github.com/luongnv89/claude-howto)
-  Visual guide to Claude Code — 40k+ stars
+  Visual guide to Claude Code — 48k+ stars
 - [asm — agent-skill-manager](https://github.com/luongnv89/agent-skill-manager)
   Universal skill manager for Claude Code, Codex, Cursor and other coding agents
 - [idd — Intention-Driven Development](https://luongnv.com/idd)
@@ -60,56 +67,68 @@
 - [music](https://music-cli.luongnv.com)
   Terminal-native music player with radio streaming and playlists
 
-## Games
-
-- [Magic Webcam — Finger Frame](https://luongnv.com/games/magic-webcam/)
-  Hand-tracked live effects in a finger quad
-- [Geometry Dash — Flux](https://luongnv.com/games/geometry-dash-flux/)
-  One-button rhythm platformer with 5 tracks
-- [Geometry Dash — Neon](https://luongnv.com/games/geometry-dash-neon/)
-  Gravity-flip neon dash platformer
-- [Free Fire — Royale](https://luongnv.com/games/free-fire-royale/)
-  Top-down battle royale with AI survivors
-- [Flappy Bird — Dash](https://luongnv.com/games/flappy-bird/)
-  One-tap flap through pipes, 3 stages
-- [Minecraft Style](https://luongnv.com/games/minecraft-style/)
-  Voxel mining survival, build and survive
-- [Elemental Tetris 3D](https://luongnv.com/games/tetris-3d/)
-  3D Tetris with elemental physics
-- [Santos Chaos 3D](https://luongnv.com/games/santos-chaos-3d/)
-  Neon night car heist in Three.js
-- [Math Chess 3D](https://luongnv.com/games/math-chess-3d/)
-  3D Vietnamese math chess with arithmetic capture
-- [Codex of Duty: Black Relay](https://luongnv.com/games/codex-of-duty/)
-  Three.js FPS — activate relays, extract
-- [Neon Snake](https://luongnv.com/games/neon-snake/)
-  Classic snake with glowing trail
-- [Night Spin](https://luongnv.com/games/night-spin/)
-  Party roulette — numbers, Truth or Dare, dice
-- [Orbital Linefall](https://luongnv.com/games/orbital-linefall/)
-  Space falling-block puzzle, 20 layers
-- [Santos Chaos](https://luongnv.com/games/santos-chaos/)
-  Top-down heist with three crooks
-- [Mortal Combat](https://luongnv.com/games/mortal-combat/)
-  3D arcade fighter, best-of-three
-- [Open Skies](https://luongnv.com/games/open-skies/)
-  Cockpit flight sim with fighters and landings
-
 ## Writing
 
-- [DeepSeek V4 Flash & GLM 5.3 Flash for Free](https://medium.com/@luongnv89/how-i-use-deepseek-v4-flash-and-glm-5-3-flash-for-free-everyday-3ebd9c60331a)
-  Free daily tokens via Cline + 9router, wired into any harness
-- [Claude Code 9% Cache Spike](https://x.com/luongnv89/status/2039682376708637046)
-  Debugging Claude Code cache in one prompt
-- [gstack MVP Step by Step](https://medium.com/@luongnv89/how-to-use-gstack-to-build-a-mvp-step-by-step-ceedb6d53f8c)
-  Build an MVP with gstack
+Latest writing (newest 2026-12-08):
+
+- [Build Your Own AI Software Factory in 6 Steps, No Coding](https://medium.com/@luongnv89/build-your-own-ai-software-factory-in-6-steps-no-coding-2418501db078)
+  2026-12-08 — Six steps, a few Markdown files, and agents that keep working on your idea for days: set up a coding agent, asm and the IDD stack, copy the prompts, and let /auto-pilot open issues, test and merge while you test the results.
+- [How I Use DeepSeek V4 Flash and GLM 5.3 Flash for Free (Every Day)](https://medium.com/@luongnv89/how-i-use-deepseek-v4-flash-and-glm-5-3-flash-for-free-everyday-3ebd9c60331a)
+  2026-09-09 — A step-by-step setup — free Cline account, 9router, and your favourite harness — that gives you 15M tokens per model per day of GLM 5.3 Flash, DeepSeek V4 Flash and Longcat 2.0, wired into Claude Code, Codex or Pi.
+- [How to Run Claude Code & Codex with Local Models via llama.cpp, Ollama, LM Studio, and vLLM (2026)](https://medium.com/@luongnv89/how-to-run-claude-code-codex-with-local-models-via-llamacpp-ollama-lmstudio-and-vllm-2026-7d00ba7e63a4)
+  2026-04-15 — A 2026 hands-on guide to running Claude Code and Codex against local models served by llama.cpp, Ollama, LM Studio, and vLLM — with setup steps, trade-offs, and when to pick each runtime.
+- [How I Debugged Claude Code's 9% Cache Spike in One Prompt](https://x.com/luongnv89/status/2039682376708637046?s=20)
+  2026-04-02 — One prompt consumed 9% of my session budget. By combining real-time usage tracking and per-interaction cache metrics, I traced the root cause to a 350K token cache recreation after a 13-hour idle gap — and asked Anthropic a hard question about their cache TTL design.
+- [How to Use gstack to Build a MVP Step by Step](https://x.com/luongnv89/status/2038386097563001284?s=20)
+  2026-03-29 — A practical walkthrough of using gstack to go from idea to working MVP — covering the full workflow from planning to shipping with AI-powered skills.
+- [gstack Is Not a Dev Tool. It's Garry Tan's Brain on AI](https://x.com/luongnv89/status/2034387319289950323)
+  2026-03-18 — Why gstack is more than a developer tool — it encodes Garry Tan's startup philosophy into an AI-powered workflow.
 - [Medium Archive](https://medium.com/@luongnv89)
   Articles on AI, Claude Code and engineering
 - [Substack](https://luongnv89.substack.com)
   Newsletter on AI tooling
 
+## Games
+
+- [Games catalog](https://luongnv.com/games/)
+  Browser games built with AI agents
+- [Magic Webcam — Finger Frame](https://luongnv.com/games/magic-webcam/)
+  Frame the world with your fingers: hold up both hands, pinch an L with thumbs and index fingers, and a live effect (pixelate, blur, invert, noir, glitch, toon, Van Gogh) renders inside the quad you trace — in real time.
+- [Geometry Dash — Flux](https://luongnv.com/games/geometry-dash-flux/)
+  One-button rhythm platformer: five escalating tracks, mode-shifting portals (cube, ship, ball, UFO, wave), and spike-jump timing locked to the beat.
+- [Geometry Dash — Neon](https://luongnv.com/games/geometry-dash-neon/)
+  Neon arrow cube auto-runs a dark track — one tap flips gravity between floor and ceiling.
+- [Free Fire — Royale](https://luongnv.com/games/free-fire-royale/)
+  Top-down battle-royale homage: drop into a tiny island, loot crates for better guns, fight AI survivors, and outlast the shrinking safe zone.
+- [Flappy Bird — Dash](https://luongnv.com/games/flappy-bird/)
+  One-tap flap through scrolling green pipes.
+- [Minecraft Style](https://luongnv.com/games/minecraft-style/)
+  Voxel mining survival across Surface, Underground and Nether-border biomes — mine blocks, build a three-level shelter, and survive the night.
+- [Elemental Tetris 3D](https://luongnv.com/games/tetris-3d/)
+  Three.js Tetris in a lit 3D well: ice, fire, snow and cold cubes with melt/quench physics, weather particles, bloom and smooth 3D motion.
+- [Santos Chaos 3D](https://luongnv.com/games/santos-chaos-3d/)
+  Neon night car heist in Three.js — three crew cars, vault crack, getaway chase and radar minimap under rising wanted stars.
+- [Math Chess 3D](https://luongnv.com/games/math-chess-3d/)
+  Vietnamese math chess on a real 3D teak table with a medieval lathe-turned set.
+- [Codex of Duty: Black Relay](https://luongnv.com/games/codex-of-duty/)
+  Night districts of Vanta.
+- [Neon Snake — Maze Runner](https://luongnv.com/games/neon-snake/)
+  Clear 8 neon mazes before three lives run out — cores, Hunters, power-ups, and a continuous neon trail on a classic Snake chassis.
+- [Night Spin](https://luongnv.com/games/night-spin/)
+  Party roulette for social nights — numbers, Truth or Dare, xúc xắc, or your own dares.
+- [Orbital Linefall: Sector Run](https://luongnv.com/games/orbital-linefall/)
+  Space-themed Tetris with 5 escalating sectors, T-spin mini/full adjudication, guideline DAS/ARR, comet salvage, and a 3D glass-and-neon command deck.
+- [Switch Heist](https://luongnv.com/games/santos-chaos/)
+  Top-down night-LA bank job with a three-crook crew — switch mid-heist to crack the vault, hold the lobby, or drive, then outrun the stars to the safehouse.
+- [Arcade Bloodline](https://luongnv.com/games/mortal-combat/)
+  A 3D side-on arcade fighter where precise spacing, blocks, special moves, and a final finishing strike decide a best-of-three duel.
+- [Open Skies](https://luongnv.com/games/open-skies/)
+  Cockpit combat flight sim over a living island — atmospheric sky, Fresnel ocean, drifting cumulus, and multi-tier pines.
+
 ## Contact
 
+- [Email](mailto:contact@luongnv.com)
+  contact@luongnv.com
 - [Website](https://luongnv.com)
   https://luongnv.com
 - [LinkedIn](https://linkedin.com/in/luongnv89)
