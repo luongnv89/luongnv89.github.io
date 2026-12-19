@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import { fetchGitHubStats, type GitHubStats } from '@/lib/github'
 import { cn } from '@/lib/utils'
 import portfolioData from '@/data/portfolio.json'
+import seedStats from '@/data/github-stats.json'
 
 // Kept fresh by the daily stats cron that rewrites portfolio.json
 const claudeHowtoStarsK = Math.floor(
@@ -39,13 +40,14 @@ const statCells: Array<{ key: keyof GitHubStats; label: string; accent?: boolean
 ]
 
 export function Hero() {
-  const [stats, setStats] = useState<GitHubStats | null>(null)
-  const [isLoading, setIsLoading] = useState(true)
+  // Seed with build-time stats (kept fresh by scripts/update-stats.js) so the
+  // numbers are in first paint (#54); the live fetch only refreshes them.
+  const [stats, setStats] = useState<GitHubStats>(seedStats)
 
   useEffect(() => {
-    fetchGitHubStats('luongnv89')
-      .then(setStats)
-      .finally(() => setIsLoading(false))
+    fetchGitHubStats('luongnv89').then((live) => {
+      if (live) setStats(live)
+    })
   }, [])
 
   return (
@@ -104,32 +106,21 @@ export function Hero() {
         , a {claudeHowtoStarsK}k-star guide to Claude Code. Learn, build, share, connect.
       </p>
 
-      {isLoading ? (
-        <div className="reveal reveal-5 mt-8 flex items-center justify-center gap-x-6">
-          {statCells.map(({ label }) => (
+      <div className="reveal reveal-5 mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-sm text-[var(--text-secondary)]">
+        {statCells.map(({ key, label, accent }) => (
+          <span key={key} className="min-w-24 text-center">
             <span
-              key={label}
-              className="h-4 w-16 animate-pulse rounded bg-[var(--bg-tertiary)]"
-            />
-          ))}
-        </div>
-      ) : stats ? (
-        <div className="reveal reveal-5 mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-sm text-[var(--text-secondary)]">
-          {statCells.map(({ key, label, accent }) => (
-            <span key={key}>
-              <span
-                className={cn(
-                  'tabular-nums',
-                  accent ? 'text-accent' : 'text-[var(--text-primary)]'
-                )}
-              >
-                {stats[key].toLocaleString()}
-              </span>{' '}
-              <span className="text-[var(--text-muted)]">{label}</span>
-            </span>
-          ))}
-        </div>
-      ) : null}
+              className={cn(
+                'tabular-nums',
+                accent ? 'text-accent' : 'text-[var(--text-primary)]'
+              )}
+            >
+              {stats[key].toLocaleString()}
+            </span>{' '}
+            <span className="text-[var(--text-muted)]">{label}</span>
+          </span>
+        ))}
+      </div>
 
       <div className="reveal reveal-5 mt-10 flex flex-wrap justify-center gap-4">
         <a href="#products" className="btn-primary">
