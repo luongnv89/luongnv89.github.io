@@ -154,9 +154,10 @@ autopilot:
   # "aggressive":   auto-merge clean PRs AND merge partial PRs when
   #                 merge_partial=true is also set (see below). Risky —
   #                 only enable on disposable/experimental repos.
-  # Note: merging to main deploys the live site (.github/workflows/deploy.yml),
-  # so auto-pilot only opens and reviews PRs here; Luong merges.
-  mode: conservative
+  # Note: merging to main deploys the live site (.github/workflows/deploy.yml).
+  # Luong switched to balanced on 2026-12-19: clean PRs merge, partial PRs
+  # stay open with a follow-up issue.
+  mode: balanced
 
   # Allow merging PRs that still have unresolved fixable review issues.
   # Default: false — never merge a partial PR.
