@@ -18,7 +18,7 @@ const products: Product[] = [
     description: 'Hands-free AI for Siri & CarPlay — "Hey Siri, ask MILO…" routes your voice to GPT, Claude, Gemini, or 200+ models.',
     url: 'https://askmilo.pro',
     logo: '/images/projects/milo.svg',
-    screenshot: '/images/projects/screenshots/milo.jpg',
+    screenshot: '/images/projects/screenshots/milo.webp',
   },
   {
     name: 'TextWiz',
@@ -26,7 +26,7 @@ const products: Product[] = [
     description: 'Local-first macOS app that runs AI "wizards" on selected text via a global hotkey (⌘⇧Space). On-device by default, no servers.',
     url: 'https://www.textwiz.pro',
     logo: '/images/projects/textwiz.svg',
-    screenshot: '/images/projects/screenshots/textwiz.jpg',
+    screenshot: '/images/projects/screenshots/textwiz.webp',
   },
   {
     name: 'custats',
@@ -34,7 +34,7 @@ const products: Product[] = [
     description: 'Claude + Codex usage tracking in your menu bar — monitor token spend, sessions, and rate limits before they bite.',
     url: 'https://custats.info',
     logo: '/images/projects/custats.svg',
-    screenshot: '/images/projects/screenshots/custats.jpg',
+    screenshot: '/images/projects/screenshots/custats.webp',
   },
   {
     name: 'devstats',
@@ -42,7 +42,7 @@ const products: Product[] = [
     description: 'GitHub stats dashboard with contribution graphs, language breakdowns, leaderboards, and shareable profile cards.',
     url: 'https://devstats.info',
     logo: '/images/projects/devstats.svg',
-    screenshot: '/images/projects/screenshots/devstats.jpg',
+    screenshot: '/images/projects/screenshots/devstats.webp',
   },
   {
     name: 'music',
@@ -50,7 +50,7 @@ const products: Product[] = [
     description: 'A terminal-native music player with radio streaming and playlists — plus its web player and docs.',
     url: 'https://music-cli.luongnv.com',
     logo: '/images/projects/music-cli.svg',
-    screenshot: '/images/projects/screenshots/music-cli.jpg',
+    screenshot: '/images/projects/screenshots/music-cli.webp',
   },
 ]
 

@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-agent-files.mjs && node scripts/copy-cv-files.js && tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/generate-agent-files.mjs && node scripts/copy-cv-files.js && tsc -b && vite build && node scripts/generate-webp.mjs && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "update-stats": "node scripts/update-stats.js",
-    "generate-agent-files": "node scripts/generate-agent-files.mjs"
+    "generate-agent-files": "node scripts/generate-agent-files.mjs",
+    "generate-webp": "node scripts/generate-webp.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -31,6 +32,7 @@
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.8.0",
     "postcss": "^8.4.49",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.17",
     "typescript": "~5.6.2",
     "typescript-eslint": "^8.18.2",

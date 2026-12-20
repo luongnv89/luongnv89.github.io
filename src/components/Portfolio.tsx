@@ -22,11 +22,11 @@ const FEATURED_OSS_LIMIT = 8
 const flagshipMeta: Record<string, { headline: string; screenshot: string }> = {
   'claude-howto': {
     headline: 'The visual, example-driven guide to Claude Code — from basics to advanced agents, in 5 languages.',
-    screenshot: '/images/projects/screenshots/claude-howto.jpg',
+    screenshot: '/images/projects/screenshots/claude-howto.webp',
   },
   'agent-skill-manager': {
     headline: "One tool to manage every AI agent's skills — install, audit, and organize 6,000+ skills across 21 coding agents, including Claude Code, Codex and Cursor.",
-    screenshot: '/images/projects/screenshots/asm.jpg',
+    screenshot: '/images/projects/screenshots/asm.webp',
   },
 }
 
