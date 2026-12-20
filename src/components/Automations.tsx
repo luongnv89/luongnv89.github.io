@@ -20,7 +20,7 @@ const automations: Automation[] = [
     how: 'Scheduled agent runs → research → fact check → publish',
     url: 'https://luongnv.com/news/',
     logo: '/images/projects/ai-gazette.svg',
-    screenshot: '/images/projects/screenshots/ai-gazette.jpg',
+    screenshot: '/images/projects/screenshots/ai-gazette.webp',
   },
   {
     name: 'Build Wiz AI Podcasts',
@@ -30,7 +30,7 @@ const automations: Automation[] = [
     how: 'Source → script → synthetic voices → Spotify, Apple Podcasts, YouTube',
     url: 'https://luongnv.com/podcast/',
     logo: '/images/projects/podcasts.svg',
-    screenshot: '/images/projects/screenshots/podcasts.jpg',
+    screenshot: '/images/projects/screenshots/podcasts.webp',
   },
   {
     name: 'Token Hunter',
@@ -40,7 +40,7 @@ const automations: Automation[] = [
     how: 'Daily scout → verify source → publish catalog → re-check every offer',
     url: 'https://freetokens.custats.info/',
     logo: '/images/projects/freetokens.svg',
-    screenshot: '/images/projects/screenshots/token-hunter.jpg',
+    screenshot: '/images/projects/screenshots/token-hunter.webp',
   },
 ]
 

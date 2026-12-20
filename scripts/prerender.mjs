@@ -60,6 +60,8 @@ try {
     let html = template
       // The homepage's ProfilePage/WebSite JSON-LD describes `/`, not this page.
       .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
+      // The headshot preload is the homepage LCP image; not used on this page.
+      .replace(/\s*<!-- Preload LCP image -->\s*<link[^>]*rel="preload"[^>]*>/, '')
       .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
       .replace(/(<meta (?:name|property)="(?:title|og:title|twitter:title)" content=")[^"]*"/g, `$1${esc(title)}"`)
       .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"/g, `$1${esc(desc)}"`)
