@@ -2,8 +2,10 @@
 <html lang="en" class="dark">
   <head>
     <script>
-      // Prevent flash: apply saved theme or default to dark
-      const theme = localStorage.getItem('theme') || 'dark';
+      // Prevent flash: saved theme wins; first visit follows the OS scheme
+      const theme =
+        localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
       if (theme === 'dark') document.documentElement.classList.add('dark');
       else document.documentElement.classList.remove('dark');
 

@@ -40,10 +40,19 @@ try {
   const template = readFileSync(resolve(dist, 'index.html'), 'utf-8')
 
   const inject = (html, pathname) => {
-    const out = html.replace(
-      '<div id="root"></div>',
-      `<div id="root" data-prerendered="${pathname}">${render(pathname)}</div>`
-    )
+    // Cloudflare Email Protection rewrites mailto anchors in served HTML
+    // ("[email protected]" until its JS runs), leaving static HTML with no
+    // mailto at all. email_off markers opt these anchors out; the address
+    // is already public in llms.txt.
+    const out = html
+      .replace(
+        '<div id="root"></div>',
+        `<div id="root" data-prerendered="${pathname}">${render(pathname)}</div>`
+      )
+      .replace(
+        /<a [^>]*href="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>/g,
+        (a) => `<!--email_off-->${a}<!--/email_off-->`
+      )
     if (out === html) throw new Error('prerender: <div id="root"></div> not found in dist/index.html')
     return out
   }
@@ -62,6 +71,9 @@ try {
       .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '')
       // The headshot preload is the homepage LCP image; not used on this page.
       .replace(/\s*<!-- Preload LCP image -->\s*<link[^>]*rel="preload"[^>]*>/, '')
+      // /index.md is the homepage Markdown export; this route has no Markdown
+      // alternate of its own, so drop the wrong-route declaration (llms.txt stays).
+      .replace(/\s*<link rel="alternate" type="text\/markdown" href="\/index\.md"[^>]*>/, '')
       .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
       .replace(/(<meta (?:name|property)="(?:title|og:title|twitter:title)" content=")[^"]*"/g, `$1${esc(title)}"`)
       .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*"/g, `$1${esc(desc)}"`)

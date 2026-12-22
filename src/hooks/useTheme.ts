@@ -11,8 +11,11 @@ function subscribe(onChange: () => void) {
   }
 }
 
-// Default to dark mode
-const readTheme = (): Theme => (localStorage.getItem('theme') as Theme | null) ?? 'dark'
+// Saved choice wins; first visit follows the OS color scheme (matches the
+// inline script in index.html, so there is no flash or hydration flip).
+const readTheme = (): Theme =>
+  (localStorage.getItem('theme') as Theme | null) ??
+  (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
 
 function writeTheme(theme: Theme) {
   localStorage.setItem('theme', theme)
@@ -48,10 +51,12 @@ export function useTheme() {
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)')
 
-    const handleChange = (e: MediaQueryListEvent) => {
-      // Only auto-switch if user hasn't set a preference
+    const handleChange = () => {
+      // Only auto-switch if user hasn't set a preference. Notify without
+      // writing: readTheme re-derives from the OS scheme, so a system change
+      // must not become a stored manual preference.
       if (!localStorage.getItem('theme')) {
-        writeTheme(e.matches ? 'dark' : 'light')
+        listeners.forEach((onChange) => onChange())
       }
     }
 
