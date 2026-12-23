@@ -8,7 +8,7 @@
       "language": "TypeScript",
       "homepage": "https://luongnv.com/asm",
       "createdAt": "2026-03-11",
-      "stars": 980,
+      "stars": 981,
       "forks": 84
     },
     {
@@ -39,7 +39,7 @@
       "homepage": "http://luongnv.com/sleek-ui/",
       "createdAt": "2026-03-26",
       "stars": 138,
-      "forks": 13
+      "forks": 14
     },
     {
       "name": "context-stats",
@@ -64,7 +64,7 @@
     {
       "name": "rex-extensions",
       "url": "https://github.com/luongnv89/rex-extensions",
-      "description": "Extensions for the Rex terminal multiplexer: PR/issue panel, Claude usage panel, tab locations, same-machine ssh tabs",
+      "description": "Rex plugins: GitHub/GitLab PR and issue panel, Claude Code usage and machine stats, sidebar tab labels with machine and folder, and color themes",
       "language": "JavaScript",
       "homepage": "http://luongnv.com/rex-extensions/",
       "createdAt": "2026-11-05",
@@ -380,6 +380,16 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "pi-roam-plugins",
+      "url": "https://github.com/luongnv89/pi-roam-plugins",
+      "description": "Plugins for Pi Roam",
+      "language": "TypeScript",
+      "homepage": "",
+      "createdAt": "2026-12-22",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "buildwiz-ai-show-media-2",
