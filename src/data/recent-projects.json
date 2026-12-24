@@ -48,7 +48,7 @@
       "language": "Python",
       "homepage": "https://luongnv.com/context-stats",
       "createdAt": "2025-12-28",
-      "stars": 119,
+      "stars": 118,
       "forks": 11
     },
     {
@@ -118,7 +118,7 @@
       "language": "TypeScript",
       "homepage": "http://luongnv.com/awesome-cheatsheets/",
       "createdAt": "2026-05-18",
-      "stars": 13,
+      "stars": 14,
       "forks": 5
     },
     {
@@ -262,6 +262,16 @@
       "forks": 1
     },
     {
+      "name": "pi-roam-plugins",
+      "url": "https://github.com/luongnv89/pi-roam-plugins",
+      "description": "Plugins for Pi Roam",
+      "language": "TypeScript",
+      "homepage": "",
+      "createdAt": "2026-12-22",
+      "stars": 1,
+      "forks": 0
+    },
+    {
       "name": "remarkable-skills",
       "url": "https://github.com/luongnv89/remarkable-skills",
       "description": "Agent skills to set up a reMarkable over SSH and send X articles, blog posts and notes to it as tablet-sized reader PDFs",
@@ -336,7 +346,7 @@
       "url": "https://github.com/luongnv89/git-auto-switch",
       "description": "Stop pushing commits from the wrong GitHub account",
       "language": "Shell",
-      "homepage": "https://luongnv.com",
+      "homepage": "https://luongnv.com/git-auto-switch/",
       "createdAt": "2025-12-28",
       "stars": 1,
       "forks": 0
@@ -380,16 +390,6 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
-    },
-    {
-      "name": "pi-roam-plugins",
-      "url": "https://github.com/luongnv89/pi-roam-plugins",
-      "description": "Plugins for Pi Roam",
-      "language": "TypeScript",
-      "homepage": "",
-      "createdAt": "2026-12-22",
-      "stars": 0,
-      "forks": 0
     },
     {
       "name": "buildwiz-ai-show-media-2",
