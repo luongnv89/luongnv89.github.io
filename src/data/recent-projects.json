@@ -262,6 +262,16 @@
       "forks": 1
     },
     {
+      "name": "claude-mods",
+      "url": "https://github.com/luongnv89/claude-mods",
+      "description": "Mods for Claude Code: small plugins that change its own interface",
+      "language": "TypeScript",
+      "homepage": "",
+      "createdAt": "2026-12-24",
+      "stars": 1,
+      "forks": 0
+    },
+    {
       "name": "pi-roam-plugins",
       "url": "https://github.com/luongnv89/pi-roam-plugins",
       "description": "Plugins for Pi Roam",
@@ -390,6 +400,16 @@
       "createdAt": "2026-03-10",
       "stars": 0,
       "forks": 1
+    },
+    {
+      "name": "mdoctor-blood",
+      "url": "https://github.com/luongnv89/mdoctor-blood",
+      "description": "mdoctor rewritten in Blood: health checks and safe cache cleanup for macOS and Linux",
+      "language": "Shell",
+      "homepage": "",
+      "createdAt": "2026-12-24",
+      "stars": 0,
+      "forks": 0
     },
     {
       "name": "buildwiz-ai-show-media-2",
